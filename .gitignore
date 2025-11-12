@@ -1,0 +1,6 @@
+# Dependency directories
+node_modules/
+
+# dotenv emvironment variables file
+.env
+.env.*.local
